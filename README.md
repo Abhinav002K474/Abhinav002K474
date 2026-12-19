@@ -45,11 +45,10 @@
 
 | Project | Description | Stack | Live |
 | :--- | :--- | :--- | :--- |
-| **[Interactive Portfolio](https://github.com/Abhinav002K474/Abhinav-Portfolio-)** | Physics-driven & 3D WebGL personal portfolio | Next.js, TypeScript, Three.js, Matter.js | [Live](https://portfolio-phoenix-x.vercel.app) |
-| **[Research Paper Answer Bot](https://github.com/Abhinav002K474/RAG-Capstone-Project)** | Grounded RAG assistant with vector search & page-level citations | Python, RAG, Vector DB | — |
-| **[Serpent's Eye](https://github.com/Abhinav002K474/Serpents-Eye-)** | Real-time OSINT & defensive investigation workbench | Python, OSINT | — |
-| **[Phoenix Prompts](https://github.com/Abhinav002K474/Phoenix-Prompts)** | Generative AI art prompts marketplace | JavaScript | [Live](https://phoenix-prompts.vercel.app) |
-| **[Zero Two AI Assistant](https://github.com/Abhinav002K474/zero-two-ai-assistant)** | Personal AI assistant web application | Python | [Live](https://zero-two-ai-assistant.vercel.app) |
+| **[Day One](https://github.com/Abhinav002K474/Day-One-AI)** | AI-powered educational platform for students, teachers & parents | Node.js, MySQL, Google Gemini | [Live](https://day-one-ayda.vercel.app) |
+| **[Blackcat YouTube Moderator Bot](https://github.com/Abhinav002K474/Youtube-Moderator-Bot-)** | Real-time AI-driven moderation bot & live analytics dashboard for YouTube Live Streams | Node.js, React, Socket.io, YouTube API | [Live](https://black-cat-pinix-10.vercel.app) |
+| **[Paradise Music and Video Web](https://github.com/Abhinav002K474/Personal-Music-App-Spotify-Clone-)** | Anime-themed music & video streaming platform with 3-band EQ and AMV/GMV visualizers | HTML, CSS, JavaScript, Web Audio API | [Live](https://personal-music-app-spotify-clone.vercel.app) |
+| **[Zero Two Personal AI Assistant](https://github.com/Abhinav002K474/Personal-AI-Assistant-Zero-Two-Anime-Theme-)** | Voice-interactive personal AI assistant with anime theme & speech synthesis | Python, Flask, Gemini AI | Localhost |
 
 ---
 
