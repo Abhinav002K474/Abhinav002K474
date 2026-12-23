@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B14,50:0A1A2F,100:D4A017&height=200&section=header&text=Abhinav%20K.&fontSize=48&fontColor=D4A017&fontAlignY=38&desc=Forging%20Knowledge%20With%20Creativity&descSize=18&descColor=E2E8F0&descAlignY=60" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B14,50:0A1A2F,100:D4A017&height=200&section=header&text=Abhinav%20K&fontSize=48&fontColor=D4A017&fontAlignY=38&desc=Forging%20Knowledge%20With%20Creativity&descSize=18&descColor=E2E8F0&descAlignY=60" width="100%" />
 
 <a href="https://portfolio-phoenix-x.vercel.app">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=D4A017&center=true&vCenter=true&width=650&lines=Multidisciplinary+Developer+%26+Designer;AI+%2F+RAG+Systems+%E2%80%A2+OSINT+Tools;Next.js+%E2%80%A2+Three.js+%E2%80%A2+Python+%E2%80%A2+TypeScript" alt="Typing SVG" />
